@@ -87,7 +87,7 @@ fun SettingsScreen(
                 }
             }
         }
-        SettingsAction("📤", s.exportCsv, s.exportCsvSub) { shareCsv(context, transactions) }
+        SettingsAction("📤", s.exportCsv, s.exportCsvSub, onClick = { shareCsv(context, transactions) })
         SettingsAction("✨", s.loadSample, s.loadSampleSub, onLoadSample)
         SettingsAction("🗑️", s.clearAll, null, { confirmClear = true }, danger = true)
         Text(s.about, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 8.dp))
